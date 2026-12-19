@@ -63,6 +63,7 @@ requirements:
 test:
   source_files:
     - tests
+    - pyproject.toml  # for pytest config
   requires:
     - pip
     - pytest
@@ -70,7 +71,7 @@ test:
     - pycontrails
   commands:
     - pip check
-    - pytest tests/unit -m "not network"
+    - pytest tests/unit
 
 about:
   home: https://py.contrails.org
