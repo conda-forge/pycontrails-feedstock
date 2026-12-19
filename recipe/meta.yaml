@@ -1,5 +1,5 @@
 {% set name = "pycontrails" %}
-{% set version = "0.66.1" %}
+{% set version = "0.67.0" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/pycontrails-{{ version }}.tar.gz
-  sha256: e76e3d49c464d6265b1b619efed540d96576c10a59a47ddc2bea863c5f46207a
+  sha256: c788a3fa6142fea1620d37c07e5bf9d1817986dcd2cf608f7a2b0293e4baff46
 
 build:
   skip: true  # [py<312]
